@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#fbe8d3"/>
+  <circle cx="300" cy="300" r="160" fill="#ffb4a2"/>
+  <rect x="520" y="200" width="520" height="360" fill="#bde0fe" rx="20"/>
+  <text x="80" y="720" font-size="40" fill="#6c757d" font-family="Arial">Silent Waves — R. Patel</text>
+</svg>

@@ -1,0 +1,18 @@
+/* Custom styles and small animations */
+body { background: #f8f9fa; }
+.hero { background: linear-gradient(90deg, #fff 60%, #eef6ff 100%); padding: 3rem 0; }
+.card-img-top { height: 180px; object-fit: cover; transition: transform .35s ease; }
+.card:hover .card-img-top { transform: scale(1.05); }
+.thumb { width: 72px; height: 72px; object-fit: cover; border-radius: 6px; transition: transform .25s ease; }
+.thumb:hover { transform: scale(1.08); }
+.fade-in { animation: fadeIn .8s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px);} to { opacity: 1; transform: none;} }
+.art-meta { color: #6c757d; font-size: .95rem; }
+.similar-list a { text-decoration: none; color: inherit; }
+.navbar-brand { font-weight:700; }
+.btn-ghost { background: transparent; border: 1px solid rgba(0,0,0,.08); }
+
+/* small responsive tweaks */
+@media (max-width: 576px) {
+  .card-img-top { height: 140px; }
+}
